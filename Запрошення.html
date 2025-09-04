@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Весільне запрошення</title>
+  <style>
+    :root { --bg:#faf7f2; --ink:#3e2e23; --btn:#6b4226; --btnh:#8c5637; }
+    html,body { margin:0; padding:0; background:var(--bg); color:var(--ink); font-family: Arial, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 24px; display:flex; flex-direction:column; gap:24px; }
+    .card { background:#fff; border-radius:16px; box-shadow:0 8px 24px rgba(0,0,0,.06); padding: 16px; }
+    .invite img { width:100%; height:auto; display:block; }
+    .cta { text-align:center; padding: 8px 0 16px; }
+    .cta a { display:inline-block; padding:14px 26px; background:var(--btn); color:#fff; text-decoration:none; border-radius:10px; font-weight:600; font-size:18px; }
+    .cta a:hover { background:var(--btnh); }
+    .note { text-align:center; font-size:14px; opacity:.8; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card invite" aria-label="Запрошення">
+      <img src="invitation.svg" alt="Весільне запрошення Карина & Владислав">
+    </section>
+    <section class="card cta" aria-label="RSVP">
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSdNw5sEjCxyEobGDwtbUfYlEo-dNigb4dwe-imSV9QYfWZicQ/viewform?usp=header" target="_blank" rel="noopener">Надати відповідь</a>
+      <div class="note">Якщо кнопка не відкрилася, скористайтеся цим посиланням: <br>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSdNw5sEjCxyEobGDwtbUfYlEo-dNigb4dwe-imSV9QYfWZicQ/viewform?usp=header" target="_blank" rel="noopener">https://docs.google.com/forms/d/e/1FAIpQLSdNw5sEjCxyEobGDwtbUfYlEo-dNigb4dwe-imSV9QYfWZicQ/viewform?usp=header</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
